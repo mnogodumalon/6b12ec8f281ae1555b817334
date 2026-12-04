@@ -1,0 +1,37 @@
+{
+  "pages": {
+    "en": {
+      "Abgesagt": "Cancelled",
+      "Aktuell ist kein Termin geplant — leg den nächsten an.": "No event is currently scheduled — create the next one.",
+      "Alles bestätigt — nächster Termin: {0}": "All confirmed — next event: {0}",
+      "Anwesend": "Present",
+      "Anwesend beim letzten Termin": "Present at last event",
+      "Anwesenheit erfassen": "Record attendance",
+      "Anwesenheit nach Termin": "Attendance by event",
+      "Auf „Fest“ setzen": "Set to \"Confirmed\"",
+      "Entschuldigt": "Excused",
+      "Fehlten:": "Absent:",
+      "Fest": "Confirmed",
+      "Fest setzen": "Confirm",
+      "Für diesen Termin ist noch keine Anwesenheit erfasst.": "No attendance has been recorded for this event yet.",
+      "In Planung": "Planned",
+      "Keine Termine in Planung.": "No events planned.",
+      "Letzter Termin — wer war dabei": "Last event — who attended",
+      "Mitglieder je Stimme": "Members per voice",
+      "Noch kein vergangener Termin.": "No past event yet.",
+      "Nächster Termin: {0} am {1}.": "Next event: {0} on {1}.",
+      "Sobald Anwesenheiten erfasst sind, erscheinen sie hier je Termin.": "Once attendance is recorded, it will appear here by event.",
+      "Stimme": "Voice",
+      "Termin anlegen": "Create event",
+      "Unentschuldigt gefehlt": "Absent without excuse",
+      "Zu bestätigen": "To be confirmed",
+      "anwesend": "present",
+      "entschuldigt": "excused",
+      "gefehlt": "absent",
+      "hat noch keine Anwesenheitsliste.": "has no attendance list yet.",
+      "und {0} weitere ohne Anwesenheitsliste.": "and {0} more without an attendance list.",
+      "{0} ist jetzt fest": "{0} is now confirmed"
+    }
+  },
+  "v": 1
+}
